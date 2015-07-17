@@ -22,8 +22,7 @@ Ejemplo de respuesta:
             "descripcion_corta":"El municipio de...",
             "nombre_completo":"ABASOLO"
 		}
-	},
-	...
+	}
 }
 ```
 ***
