@@ -1,0 +1,1 @@
+n entidades de un tipo con el mayor indice de cumplimiento 
