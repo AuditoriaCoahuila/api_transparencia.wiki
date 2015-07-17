@@ -1,7 +1,7 @@
 # WEB SERVICES   TRANSPARENCIA ASEC
 Los Web Services habilitados son:
 
-* get_evaluacion_entidad: Detalle de cumplimiento de informacion de una entidad 
+* [[get_evaluacion_entidad]]: Detalle de cumplimiento de informacion de una entidad 
 
 * get_documentos_entidad: Obtencion de relacion de documentos de una entidad 
 
