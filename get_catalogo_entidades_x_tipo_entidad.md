@@ -10,7 +10,16 @@ Ejemplo de llamada:
 Ejemplo de respuesta:
 
 ```json 
-
+{"1":
+	{
+		"id":"1",
+		"tipo_entidad":"Municipios",
+		"nombre":"ABASOLO",
+		"descripcion_250":"El municipio de Abasolo se localiza en ...",
+		"nombre_completo":"ABASOLO"
+	},
+	...
+}
 ```
 ***
 Volver al inicio [[home]]

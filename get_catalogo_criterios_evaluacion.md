@@ -9,7 +9,15 @@ Ejemplo de llamada:
 Ejemplo de respuesta:
 
 ```json 
-
+{"21":
+	{
+		"id":"21",
+		"concepto":"\u00bfEl presupuesto de egresos es legible ",
+		"explicacion":null,
+		"vigente":"t"
+	},
+	...
+}
 ```
 ***
 Volver al inicio [[home]]

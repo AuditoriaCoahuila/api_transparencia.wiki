@@ -10,7 +10,33 @@ Ejemplo de llamada:
 Ejemplo de respuesta:
 
 ```json 
-
+{"1":{
+		"datos_entidad":{
+			"id":"1",
+			"tipo_entidad":"Municipios",
+			"nombre":"ABASOLO",
+			"nombre_completo":"ABASOLO",
+			"descripcion":"El municipio de Abasolo se localiza en ..."
+		},
+		"indicadores":{
+			"1":{
+				"id":"1",
+				"concepto":"Regi\u00f3n",
+				"tipo_dato":"varchar",
+				"anio":"2015",
+				"valor":"centro"
+			},
+			"2":{
+				"id":"2",
+				"concepto":"Mes de aprobaci\u00f3n de la adenda",
+				"tipo_dato":"varchar",
+				"anio":"2015",
+				"valor":"agosto"
+			},
+			...
+		}
+	}
+}
 ```
 ***
 Volver al inicio [[home]]
