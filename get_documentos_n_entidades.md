@@ -1,7 +1,7 @@
 Obtencion de relacion de documentos de n entidades 
 
 Parametros: 
-* accion (string): get_evaluacion_entidad
+* accion (string): get_documentos_n_entidades
 *  (): 
 
 Ejemplo de llamada:

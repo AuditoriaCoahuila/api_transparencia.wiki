@@ -1,7 +1,7 @@
-Detalle de cumplimiento de informacion de una entidad
+Regresa los documentos asociados a una entidad
 
 Parametros: 
-* accion (string): get_evaluacion_entidad
+* accion (string): get_documentos_entidad
 * id_entidad (int): id de la entidad deseada 
 
 Ejemplo de llamada:

@@ -1,7 +1,7 @@
-Cumplimiento de n requerimientos de todas las entidades 
+Cumplimiento de todos los requerimientos de todas las entidades 
 
 Parametros: 
-* accion (string): get_evaluacion_entidad
+* accion (string): get_cumplimiento_todas_entidades_todos_criterios
 *  (): 
 
 Ejemplo de llamada:

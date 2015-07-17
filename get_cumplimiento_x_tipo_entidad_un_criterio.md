@@ -1,7 +1,7 @@
 Cumplimiento de un requerimiento de todas las entidades de un tipo 
 
 Parametros: 
-* accion (string): get_evaluacion_entidad
+* accion (string): get_cumplimiento_x_tipo_entidad_un_criterio
 *  (): 
 
 Ejemplo de llamada:
