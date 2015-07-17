@@ -1,2 +1,16 @@
-Obtencion de relacion de documentos de una entidad 
-http://tnservice.asecoahuila.gob.mx/web_service.php?accion=get_documentos_entidad&id_entidad=1
+Detalle de cumplimiento de informacion de una entidad
+
+Parametros: 
+* accion (string): get_evaluacion_entidad
+*  (): 
+
+Ejemplo de llamada:
+* http://tnservice.asecoahuila.gob.mx/web_service.php?accion=get_documentos_entidad&id_entidad=1
+
+Ejemplo de respuesta:
+
+```json 
+
+```
+***
+Volver al inicio [[home]]
