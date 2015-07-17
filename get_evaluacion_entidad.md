@@ -1,4 +1,4 @@
-Descripcion del web service: Detalle de cumplimiento de informacion de una entidad
+Detalle de cumplimiento de informacion de una entidad
 
 Parametros: 
 * accion (string): get_evaluacion_entidad
@@ -10,18 +10,21 @@ Ejemplo de llamada:
 Ejemplo de respuesta:
 
 ```json 
-{"1":
-    {"porcentaje_cumplimiento":
+{"1":{"porcentaje_cumplimiento":
         {"2014":
             {"anio":"2014",
             "porcentaje_cumplimiento":97.5,
             "numero_normas_cumplidas":"78"}},
-        "datos_entidad":          
-            {"id":"1",
+        "datos_entidad":{
+			"id":"1",
             "tipo_entidad":"Municipios",
             "nombre":"ABASOLO",
             "descripcion_corta":"El municipio de...",
-            "nombre_completo":"ABASOLO"}}}
+            "nombre_completo":"ABASOLO"
+		}
+	},
+	...
+}
 ```
 ***
 Volver al inicio [[home]]
