@@ -1,2 +1,0 @@
-http://tnservice.asecoahuila.gob.mx/web_service.php?accion=get_cumplimiento_x_tipo_entidad_todos_criterios&id_tipo_entidad=6
-get_cumplimiento_todas_entidades_todos_criterios
